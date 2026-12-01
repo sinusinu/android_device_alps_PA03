@@ -1,0 +1,6 @@
+ro.vendor.rc=/vendor/etc/init/hw/
+ro.sf.lcd_density=210
+camera.disable_zsl_mode=1
+ro.oem_unlock_supported=1
+persist.vendor.connsys.fm_chipid=mt6627
+ro.radio.noril=true
