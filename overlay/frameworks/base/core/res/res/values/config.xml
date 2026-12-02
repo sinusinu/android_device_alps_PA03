@@ -12,4 +12,5 @@
         <item>bugreport</item>
         <item>screenshot</item>
     </string-array>
+    <bool name="config_cameraDoubleTapPowerGestureEnabled">false</bool>
 </resources>
