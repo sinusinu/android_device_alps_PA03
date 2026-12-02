@@ -91,3 +91,7 @@ PRODUCT_PACKAGES += FMRadio \
 # Fix FM radio /dev/fm ownership problem
 PRODUCT_COPY_FILES += \
     device/alps/PA03/init.pa03_fm.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.pa03_fm.rc
+
+# Fix hw video enc/dec ownership problem
+PRODUCT_COPY_FILES += \
+    device/alps/PA03/init.pa03_media.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.pa03_media.rc
