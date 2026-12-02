@@ -34,9 +34,9 @@ Working:
 - Headphone jack
 - Bluetooth audio
 - FM Radio
+- Hardware accelerated video enc/dec
 
 Not working:
-- `scrcpy` (and possibly Cast) - probably means no HW accelerated video encoding?
 - Other things I've probably missed
 
 Won't fix:
