@@ -13,4 +13,5 @@
         <item>screenshot</item>
     </string-array>
     <bool name="config_cameraDoubleTapPowerGestureEnabled">false</bool>
+    <integer name="config_screenBrightnessSettingMinimum">1</integer>
 </resources>
